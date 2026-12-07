@@ -119,6 +119,29 @@ DOI: https://doi.org/10.1109/ACCESS.2025.3620677
 
 -----
 
+## ⚠️ Privacy Risk Notice and No Re-identification
+
+**Risk.** EEG carries person-specific patterns. The files contain no names, but removing names does not make EEG anonymous.
+
+**Do not:**
+  1. identify, or try to identify, any participant;
+  2. link these data to a named or otherwise identifiable person, including through other EEG recordings, social media, or public or commercial records;
+  3. contact, or try to contact, any participant;
+  4. use these data, or models trained on them, to recognise, profile or monitor participants;
+  5. publish or share anything that reveals, or helps others reveal, a participant's identity.
+
+**Privacy and security research** that matches coded records only to other coded records, never to a name or a real person, is welcome. Please obtain ethics review where your institution requires it, and report results in aggregate.
+
+**If you share or adapt the data,** please keep this notice with it.
+
+**If you identify someone by accident,** stop, do not record or share the identity, and write to huytungst@gmail.com.
+
+**Relation to the license.** These terms protect the participants' privacy. CC BY-NC 4.0 is a copyright license and does not license privacy rights (Section 2(b)(1)). Data protection law, including Korea's Personal Information Protection Act, may apply to your use. This notice does not change the copyright permissions below.
+
+*Notice added: 7 December 2026*
+
+-----
+
 ## ⚖️ License
 
 This dataset is licensed under **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)**
